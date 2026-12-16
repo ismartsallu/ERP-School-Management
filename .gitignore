@@ -1,0 +1,11 @@
+target/
+data/
+uploads/
+*.log
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Keep the Maven wrapper (.mvn/wrapper) committed; ignore only the downloaded jar
+.mvn/wrapper/maven-wrapper.jar
